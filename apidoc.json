@@ -1,0 +1,10 @@
+{
+  "name": "API de Inventario",
+  "version": "1.0.0",
+  "description": "Documentación de la API REST para inventario",
+  "title": "Documentación API Inventario",
+  "url": "http://localhost:3000/api",
+  "sampleUrl": false,
+  "defaultVersion": "1.0.0"
+
+}

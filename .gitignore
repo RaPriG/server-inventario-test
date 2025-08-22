@@ -1,0 +1,12 @@
+# Node modules
+node_modules/
+
+# Logs
+app.log
+
+# Environment variables
+.env
+
+# Build output
+dist/
+build/
